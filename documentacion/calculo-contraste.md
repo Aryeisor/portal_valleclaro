@@ -100,7 +100,7 @@ Los resultados se pueden comprobar par por par en el WebAIM Contrast Checker (ht
 | 9 | `#E8F0F8` | `#1F4E79` | **7.53:1** | 4.5 | Sí | Lema del encabezado |
 | 10 | `#FFFFFF` | `#173B5C` | **11.56:1** | 4.5 | Sí | Menú principal, pie de página, botones al pasar el mouse |
 | 11 | `#E8F0F8` | `#173B5C` | **10.05:1** | 4.5 | Sí | Enlaces del pie al pasar el mouse |
-| 12 | `#F9A825` amarillo | `#1F4E79` | **4.40:1** | 3 (texto grande) | Sí | «10 % de descuento» en el título del banner: `h2` en negrita de 24 px en celular y 36 px en pantallas anchas. **No cumpliría como texto normal (4.5)** |
+| 12 | `#F9A825` amarillo | `#1F4E79` | **4.40:1** | 3 (texto grande) | Sí | «10 % de descuento» en el título del banner: `h2` en negrita de 20 a 24 px en celular y de 24 a 36 px en pantallas anchas (`clamp()` en `componentes.css`; medido el 2026-12-01: 22.4 px con 320 px de ancho y 35.2 px con 1280 px). Siempre supera 18.66 px en negrita. **No cumpliría como texto normal (4.5)** |
 | 13 | `#1F4E79` | `#E3EDF6` primario claro | **7.31:1** | 4.5 | Sí | Submenú y acordeón al pasar el mouse, ícono de accesos rápidos |
 | 14 | `#173B5C` | `#E3EDF6` | **9.75:1** | 4.5 | Sí | Botón secundario y botón del banner al pasar el mouse |
 | 15 | `#1A1A1A` | `#E3EDF6` | **14.68:1** | 4.5 | Sí | Mensaje «La sesión expiró» |
