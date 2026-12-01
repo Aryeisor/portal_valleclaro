@@ -27,7 +27,7 @@ Este portal busca cumplir las **Pautas de Accesibilidad para el Contenido Web (W
 - No se ha ejecutado el validador HTML del W3C sobre las páginas de esta versión.
 - La tabla de documentos de la página Descargas se desplaza horizontalmente dentro de su recuadro en pantallas angostas. La página completa no se desplaza.
 - El formulario PQRS es una simulación académica: no envía datos y el número de radicado es ficticio.
-- La sesión del formulario PQRS dura 2 minutos con fines de demostración. Un minuto antes aparece un aviso para pedir más tiempo.
+- La sesión del formulario PQRS dura 20 minutos. Un minuto antes aparece un aviso para pedir más tiempo, y si nadie responde la sesión se renueva sola sin borrar lo escrito. Para probar el aviso sin esperar 20 minutos existe un modo de demostración con tiempos cortos (2 minutos): se activa agregando `?demo=1` al final de la dirección de la página, por ejemplo `pqrs.html?demo=1`.
 - Las preferencias de tamaño de texto y alto contraste se guardan solo en este navegador. Si el navegador bloquea el almacenamiento, se pierden al cerrar la página.
 
 ## Fecha de la última revisión

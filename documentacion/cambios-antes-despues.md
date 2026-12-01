@@ -617,8 +617,9 @@ setTimeout(function () {
 **Código después** (`despues/js/pqrs.js` y `despues/pqrs.html`):
 
 ```js
-/* E18 corregido: la sesión dura 2 minutos y se avisa 1 minuto antes de que expire */
-const TIEMPO_SESION_MS = 120000;
+/* E18 corregido: la sesión dura 20 minutos (2 minutos con ?demo=1) y se avisa 1 minuto antes de que expire */
+const ES_DEMO = new URLSearchParams(location.search).get('demo') === '1';
+const TIEMPO_SESION_MS = ES_DEMO ? 120000 : 1200000;
 const AVISO_ANTES_MS = 60000;
 …
 /* E18 corregido: aviso accesible (role="alertdialog") y el foco pasa al botón "Necesito más tiempo" */
@@ -634,7 +635,7 @@ function mostrarAviso() {
 <dialog class="aviso-sesion" id="aviso-sesion" role="alertdialog" aria-labelledby="titulo-aviso-sesion" aria-describedby="texto-aviso-sesion">
 ```
 
-- **Cómo verificar:** para no esperar 2 minutos, en una copia local cambiar las constantes a `20000` y `10000` (no subir ese cambio). A los 10 s aparece el aviso con el foco en «Necesito más tiempo»; al pulsarlo, el aviso se cierra, el foco vuelve al campo donde estaba y el tiempo se reinicia. Con NVDA, el aviso se lee al abrirse.
+- **Cómo verificar:** para no esperar 20 minutos, abrir `pqrs.html?demo=1` (la sesión dura 2 minutos y el aviso aparece al minuto; sin `?demo=1` dura 20 minutos y el aviso aparece al minuto 19). Al aparecer el aviso, el foco queda en «Necesito más tiempo»; al pulsarlo, el aviso se cierra, el foco vuelve al campo donde estaba y el tiempo se reinicia. Con NVDA, el aviso se lee al abrirse.
 - **Evidencia sugerida:** `E18-antes.png` / `E18-despues.png` (formulario vacío tras expirar / aviso abierto); video `videos/sesion-pqrs-despues.mp4`.
 
 ### E19 · Sin confirmación al enviar

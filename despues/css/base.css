@@ -140,7 +140,7 @@ a[href^="tel:"] { overflow-wrap: anywhere; }
 }
 
 /* ---------- Alto contraste (activado con js/preferencias.js) ---------- */
-/* Fondo negro, texto blanco y enlaces, títulos y controles en amarillo: todas las combinaciones superan 15:1 */
+/* Fondo negro y texto blanco (21:1). Enlaces y títulos quedan en blanco porque la regla genérica de abajo es más específica que la de amarillo; solo .boton, .marca-nombre, .resaltado y el botón activo van en amarillo (17.2:1). Errores #FF9E9E (10.64:1) y placeholder #CCCCCC (13.08:1). Todo supera 4.5:1 */
 html.alto-contraste,
 html.alto-contraste *:not(img):not(svg):not(svg *) {
   background-color: #000000 !important;

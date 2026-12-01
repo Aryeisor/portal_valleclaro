@@ -123,7 +123,7 @@ Los resultados se pueden comprobar par por par en el WebAIM Contrast Checker (ht
 | # | Texto | Fondo | Relación | ¿Cumple? | Dónde se usa |
 |---|---|---|---|---|---|
 | 29 | `#FFFFFF` | `#000000` | **21.00:1** | Sí | Todo el texto |
-| 30 | `#FFEB3B` | `#000000` | **17.20:1** | Sí | Enlaces, títulos, botones |
+| 30 | `#FFEB3B` | `#000000` | **17.20:1** | Sí | Solo `.boton`, `.marca-nombre` y `.resaltado` (ver la nota 3: los enlaces y títulos se ven en blanco, fila 29) |
 | 31 | `#000000` | `#FFEB3B` | **17.20:1** | Sí | Botón «Alto contraste» activo |
 | 32 | `#FF9E9E` | `#000000` | **10.64:1** | Sí | Mensajes de error |
 | 33 | `#CCCCCC` | `#000000` | **13.08:1** | Sí | Texto de ejemplo (placeholder) |
@@ -148,7 +148,7 @@ Los resultados se pueden comprobar par por par en el WebAIM Contrast Checker (ht
 
 1. **Todos los pares de texto cumplen AA**, incluidos los del modo de alto contraste. El más justo es el amarillo del banner (4.40:1), que cumple solo porque es texto grande en negrita. Si algún día se usa ese amarillo en texto normal, no cumpliría.
 2. **Foco sobre blanco:** el contorno amarillo por sí solo da 1.97:1 contra el blanco. El indicador cumple porque va acompañado de una sombra `#1A1A1A` de 6 px (17.40:1 contra el blanco). Sobre el azul del menú y del pie, el amarillo cumple solo (5.87:1).
-3. **Comentarios del CSS que no coinciden del todo con el cálculo:** `base.css` dice que todas las combinaciones del alto contraste «superan 15:1», pero `#FF9E9E` da 10.64:1 y `#CCCCCC` 13.08:1. Igual cumplen AA y AAA. El «17:1» de `#1A1A1A` es 17.40:1, redondeado hacia abajo.
+3. **Alto contraste: enlaces y títulos en blanco, no en amarillo.** En `base.css` la regla genérica `html.alto-contraste *:not(img):not(svg):not(svg *)` (especificidad 0,1,4) gana a `html.alto-contraste a, h1, h2, h3, legend, summary, button` (0,1,2), aunque ambas usan `!important`. Por eso enlaces, títulos, `legend`, `summary` y botones genéricos se ven en blanco (21:1, fila 29) y no en amarillo; los enlaces siguen subrayados (1.4.1). Solo `.boton`, `.marca-nombre` y `.resaltado` (0,2,1) y el botón activo (0,3,1) quedan en amarillo. Cumple AA (1.4.3) en ambos casos. Se registró en `hallazgos_para_miguel.md` y el 2026-12-01 se corrigió el comentario del CSS, que decía «enlaces, títulos y controles en amarillo» y «superan 15:1» (`#FF9E9E` da 10.64:1 y `#CCCCCC` 13.08:1); el comportamiento del código no cambió. El «17:1» de `#1A1A1A` es 17.40:1, redondeado hacia abajo.
 
 ## 5. Comparación con los colores de `antes/` que no cumplían (E04 y E16)
 
