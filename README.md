@@ -11,6 +11,7 @@ El objetivo es demostrar, con evidencia medible, cómo mejora un portal de servi
 
 ## Contenido
 
+- [Prototipo navegable](#prototipo-navegable)
 - [Cómo abrir el proyecto](#cómo-abrir-el-proyecto)
 - [Páginas del portal](#páginas-del-portal)
 - [Los 22 errores](#los-22-errores)
@@ -21,6 +22,22 @@ El objetivo es demostrar, con evidencia medible, cómo mejora un portal de servi
 - [Estructura de carpetas](#estructura-de-carpetas)
 - [Convenciones](#convenciones)
 - [Integrantes](#integrantes)
+
+## Prototipo navegable
+
+El portal está publicado en GitHub Pages, sin instalar nada:
+
+| Versión | Enlace | Qué es |
+| --- | --- | --- |
+| Portada del proyecto | [https://aryeisor.github.io/portal_valleclaro/](https://aryeisor.github.io/portal_valleclaro/) | Entrada a las dos versiones |
+| **Antes** (original, con 22 errores) | [https://aryeisor.github.io/portal_valleclaro/antes/](https://aryeisor.github.io/portal_valleclaro/antes/) | Versión de partida para el diagnóstico |
+| **Después** (rediseñada, corregida) | [https://aryeisor.github.io/portal_valleclaro/despues/](https://aryeisor.github.io/portal_valleclaro/despues/) | Versión final, con declaración de accesibilidad |
+
+Páginas de la versión rediseñada: [Inicio](https://aryeisor.github.io/portal_valleclaro/despues/index.html) · [Noticias](https://aryeisor.github.io/portal_valleclaro/despues/noticias.html) · [Trámites](https://aryeisor.github.io/portal_valleclaro/despues/tramites.html) · [Certificado de residencia](https://aryeisor.github.io/portal_valleclaro/despues/tramite-certificado-residencia.html) · [PQRS](https://aryeisor.github.io/portal_valleclaro/despues/pqrs.html) · [FAQ](https://aryeisor.github.io/portal_valleclaro/despues/faq.html) · [Descargas](https://aryeisor.github.io/portal_valleclaro/despues/descargas.html) · [Declaración de accesibilidad](https://aryeisor.github.io/portal_valleclaro/despues/accesibilidad.html)
+
+Para probar el aviso de cierre de sesión del formulario PQRS sin esperar 20 minutos, abre [`pqrs.html?demo=1`](https://aryeisor.github.io/portal_valleclaro/despues/pqrs.html?demo=1) (2 minutos).
+
+Repositorio: [github.com/Aryeisor/portal_valleclaro](https://github.com/Aryeisor/portal_valleclaro)
 
 ## Cómo abrir el proyecto
 
@@ -36,7 +53,7 @@ No necesita servidor, base de datos ni instalación: es HTML, CSS y JavaScript p
 
 También se pueden abrir directamente `antes/index.html` o `despues/index.html`.
 
-El sitio está pensado para publicarse en GitHub Pages desde la rama `main`; las dos versiones quedan en `/antes/` y `/despues/` del mismo enlace.
+El sitio se publica en GitHub Pages desde la rama `main` (Settings → Pages → *Deploy from a branch* → `main` / `(root)`); las dos versiones quedan en `/antes/` y `/despues/` del mismo enlace.
 
 **Fuera de alcance:** inicio de sesión, base de datos, pagos en línea y envío real de correos. El formulario PQRS simula el envío con JavaScript y genera un número de radicado ficticio (por ejemplo `VC-2026-000123`).
 
